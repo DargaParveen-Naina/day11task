@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="word">Nainaa</div>
+    <div class="word">Parveen</div>
+    <div class="word">Maahi</div>
+    <script>
+        let li1=document.createElement("li")
+        let li2=document.createElement("li")
+        let li3=document.createElement("li")
+        let li4=document.createElement("li")
+        let li5=document.createElement("li")
+        let li6=document.createElement("li")
+        let li7=document.createElement("li")
+        let li8=document.createElement("li")
+        let li9=document.createElement("li")
+        let li10=document.createElement("li")
+        li1.innerHTML="Nainaa"
+        li2.innerHTML="Saira"
+        li3.innerHTML="Valli"
+        li4.innerHTML="Parveen"
+        li5.innerHTML="Teja"
+        li6.innerHTML="Aaliyaa"
+        li7.innerHTML="Sonu"
+        li8.innerHTML="Sonyy"
+        li9.innerHTML="Aqsa"
+        li10.innerHTML="Arfa"
+
+        let input_box=document.createElement("input")
+        input_box.innerHTML="Enter Student Name"
+        document.body.appendChild(input_box)
+        let add_btn=document.createElement("button")
+        add_btn.innerHTML="Add"
+        document.body.appendChild(add_btn)
+        add_btn.onclick=function Add(){
+            document.body.append(li1,li2,li3,li4,li5,li6,li7,li8,li9,li10)
+        }
+
+        let remove_btn=document.createElement("button")
+        remove_btn.innerHTML="Remove Last"
+        document.body.appendChild(remove_btn)
+        remove_btn.onclick=function RemoveLast(){
+            document.body.removeChild(li1)
+            document.body.removeChild(li2)
+            document.body.removeChild(li3)
+            document.body.removeChild(li4)
+            document.body.removeChild(li5)
+            document.body.removeChild(li6)
+            document.body.removeChild(li7)
+            document.body.removeChild(li8)
+            document.body.removeChild(li9)
+            document.body.removeChild(li10)
+        }
+
+        let a=document.querySelector(".word")
+        console.log(a)
+        a.innerHTML="Valli"
+        console.log(a.innerHTML)
+        let b=document.querySelectorAll(".word")
+        console.log(b)
+        console.log(b[0].innerHTML)
+
+    </script>
+</body>
+</html>
